@@ -1,0 +1,271 @@
+{
+  "generated_at": "2026-07-02T19:39:19.330556+00:00",
+  "source_registrations": "data\\De-Distortions Registrations Task\\outputs_de_distortion_FINAL\\registrations_cleaned_annual.csv",
+  "source_wealth": "_cache\\sector_wealth_composite.parquet",
+  "source_drive_time_matrix": "_cache\\dealer_drive_time_matrix.parquet",
+  "routing": {
+    "engine": "GraphHopper 11.0 local",
+    "profile": "car",
+    "drive_time_type": "free-flow road drive time"
+  },
+  "segments": {
+    "core_supercar": {
+      "label": "Core Supercar",
+      "fit_status": "ok",
+      "A": 2.0240883472664297,
+      "k": 19.208837122438673,
+      "C": 0.881721631625318,
+      "r_squared": 0.21142978340551333,
+      "weighted_mae": 0.32349180161777635,
+      "weighted_rmse": 0.3804859365170419,
+      "validation": {
+        "holdout_repeats": 30,
+        "holdout_mean_mae": 0.3218958597949148,
+        "holdout_mean_rmse": 0.37908402028789673,
+        "holdout_mean_r_squared": 0.20457205789444283,
+        "bootstrap_repeats": 100,
+        "bootstrap_ci": {
+          "A": {
+            "p05": 1.7688404645611606,
+            "p50": 2.214390961582183,
+            "p95": 44.625088013848796
+          },
+          "k": {
+            "p05": 1.0000000001144391,
+            "p50": 17.977052268670523,
+            "p95": 75.59169113220196
+          },
+          "C": {
+            "p05": 0.028715202253596785,
+            "p50": 0.7543279609842166,
+            "p95": 1.21385010789621
+          }
+        }
+      },
+      "fit_mode": "observed_mclaren",
+      "brands_in_fit": [
+        "McLaren",
+        "Ferrari",
+        "Lamborghini"
+      ],
+      "fit_basis": "competitive_brand_share",
+      "n_units_fitted": 1154.019140844694,
+      "n_sectors_fitted": 673,
+      "n_total_sectors_in_fit_frame": 673,
+      "n_observations": 2019,
+      "n_bins": 19,
+      "fragile": false,
+      "fragile_reasons": [],
+      "requires_volume_assumption": false
+    },
+    "gt": {
+      "label": "GT",
+      "fit_status": "ok",
+      "A": 9.17663079890454,
+      "k": 2.7715411222466098,
+      "C": 0.6465928583316032,
+      "r_squared": 0.15239584545325335,
+      "weighted_mae": 0.27130331259619384,
+      "weighted_rmse": 0.3515825921929616,
+      "validation": {
+        "holdout_repeats": 30,
+        "holdout_mean_mae": 0.2705708756331813,
+        "holdout_mean_rmse": 0.3507701468742301,
+        "holdout_mean_r_squared": 0.15186946806035556,
+        "bootstrap_repeats": 100,
+        "bootstrap_ci": {
+          "A": {
+            "p05": 4.518508770674552,
+            "p50": 8.939898538090828,
+            "p95": 16.1214410626417
+          },
+          "k": {
+            "p05": 1.7263895533627436,
+            "p50": 2.7875910729045623,
+            "p95": 3.810343434217184
+          },
+          "C": {
+            "p05": 0.244478820323146,
+            "p50": 0.5998918903838801,
+            "p95": 0.87175762690181
+          }
+        }
+      },
+      "fit_mode": "observed_mclaren",
+      "brands_in_fit": [
+        "McLaren",
+        "Ferrari",
+        "Aston Martin",
+        "Bentley"
+      ],
+      "fit_basis": "competitive_brand_share",
+      "n_units_fitted": 1977.9670210971296,
+      "n_sectors_fitted": 1006,
+      "n_total_sectors_in_fit_frame": 1006,
+      "n_observations": 4024,
+      "n_bins": 19,
+      "fragile": false,
+      "fragile_reasons": [],
+      "requires_volume_assumption": false
+    },
+    "upper_gt": {
+      "label": "Upper GT",
+      "fit_status": "ok",
+      "A": 1.9044354415913032,
+      "k": 5.663407920056081,
+      "C": 0.22510101935800697,
+      "r_squared": 0.07658327188064673,
+      "weighted_mae": 0.3679463133625531,
+      "weighted_rmse": 0.41312146459605953,
+      "validation": {
+        "holdout_repeats": 30,
+        "holdout_mean_mae": 0.37297979141187315,
+        "holdout_mean_rmse": 0.41747659693288447,
+        "holdout_mean_r_squared": 0.05564316893486795,
+        "bootstrap_repeats": 100,
+        "bootstrap_ci": {
+          "A": {
+            "p05": 1.6223483335138673,
+            "p50": 3.441065645025626,
+            "p95": 12.810541661868331
+          },
+          "k": {
+            "p05": 1.6082974189701906,
+            "p50": 6.323331375754772,
+            "p95": 12.079080915449222
+          },
+          "C": {
+            "p05": 0.14701110952801127,
+            "p50": 0.3095866235865881,
+            "p95": 0.7231574086317218
+          }
+        }
+      },
+      "fit_mode": "competitor_derived",
+      "brands_in_fit": [
+        "Ferrari",
+        "Rolls-Royce",
+        "Aston Martin"
+      ],
+      "fit_basis": "competitive_brand_share",
+      "n_units_fitted": 666.5238410596025,
+      "n_sectors_fitted": 417,
+      "n_total_sectors_in_fit_frame": 417,
+      "n_observations": 1251,
+      "n_bins": 19,
+      "fragile": true,
+      "fragile_reasons": [
+        "competitor-derived or limited-history segment; wider uncertainty required"
+      ],
+      "requires_volume_assumption": true
+    },
+    "upper_supercar": {
+      "label": "Upper Supercar",
+      "fit_status": "ok",
+      "A": 1.9141929984110526,
+      "k": 10.890116647450421,
+      "C": 0.661056487615024,
+      "r_squared": 0.10184146151835793,
+      "weighted_mae": 0.42005537759932043,
+      "weighted_rmse": 0.4496937928254153,
+      "validation": {
+        "holdout_repeats": 30,
+        "holdout_mean_mae": 0.4296635653946134,
+        "holdout_mean_rmse": 0.4593899460192949,
+        "holdout_mean_r_squared": 0.06848715840727367,
+        "bootstrap_repeats": 100,
+        "bootstrap_ci": {
+          "A": {
+            "p05": 1.4627504864560539,
+            "p50": 7.172367919479996,
+            "p95": 49.99999998735045
+          },
+          "k": {
+            "p05": 2.7263403132083535,
+            "p50": 34.38215365071921,
+            "p95": 139.62980827764184
+          },
+          "C": {
+            "p05": 0.001000000000000002,
+            "p50": 0.2549402345585623,
+            "p95": 0.897260901847297
+          }
+        }
+      },
+      "fit_mode": "competitor_derived",
+      "brands_in_fit": [
+        "Lamborghini",
+        "Ferrari"
+      ],
+      "fit_basis": "competitive_brand_share",
+      "n_units_fitted": 334.0314462069423,
+      "n_sectors_fitted": 244,
+      "n_total_sectors_in_fit_frame": 244,
+      "n_observations": 488,
+      "n_bins": 19,
+      "fragile": true,
+      "fragile_reasons": [
+        "competitor-derived or limited-history segment; wider uncertainty required"
+      ],
+      "requires_volume_assumption": true
+    },
+    "suv": {
+      "label": "SUV",
+      "fit_status": "ok",
+      "A": 3.0674200325896983,
+      "k": 6.759108279477711,
+      "C": 0.5875623949626332,
+      "r_squared": 0.06971310673002695,
+      "weighted_mae": 0.24608321097953983,
+      "weighted_rmse": 0.32015661828053565,
+      "validation": {
+        "holdout_repeats": 30,
+        "holdout_mean_mae": 0.24697594599503797,
+        "holdout_mean_rmse": 0.32140197141725635,
+        "holdout_mean_r_squared": 0.0676747038231859,
+        "bootstrap_repeats": 100,
+        "bootstrap_ci": {
+          "A": {
+            "p05": 1.366215907819039,
+            "p50": 3.217500925844368,
+            "p95": 5.883857363728279
+          },
+          "k": {
+            "p05": 3.0805448285937835,
+            "p50": 6.457047461495636,
+            "p95": 12.349626779764474
+          },
+          "C": {
+            "p05": 0.22808001535581238,
+            "p50": 0.5653774865737023,
+            "p95": 0.740952262845412
+          }
+        }
+      },
+      "fit_mode": "competitor_derived",
+      "brands_in_fit": [
+        "Bentley",
+        "Rolls-Royce",
+        "Aston Martin",
+        "Ferrari",
+        "Lamborghini"
+      ],
+      "fit_basis": "competitive_brand_share",
+      "n_units_fitted": 3248.624079209836,
+      "n_sectors_fitted": 1313,
+      "n_total_sectors_in_fit_frame": 1313,
+      "n_observations": 6565,
+      "n_bins": 19,
+      "fragile": true,
+      "fragile_reasons": [
+        "competitor-derived or limited-history segment; wider uncertainty required"
+      ],
+      "requires_volume_assumption": true
+    }
+  },
+  "hypercar": {
+    "excluded": true,
+    "fit_mode": "fragile_allocation_led",
+    "reason": "Allocation-led limited-run segment; not treated as a normal network demand curve."
+  }
+}
